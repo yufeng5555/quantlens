@@ -2,7 +2,7 @@
   "format": "local-demo-source-baseline-v1",
   "scope": "reviewed educational candidate; not an external signature",
   "files": {
-    "apps/web/package-lock.json": "sha256:b849a28db35fb2131e313fe6d457456ecfa198c3515513a9c461b662095b96b9",
+    "apps/web/package-lock.json": "sha256:0c9b1499abf3d58a26a101618435afc7a632d9ef6b2a6828743ce8dc00904ea6",
     "packages/strategy-schema/python/quantlens_schema/__init__.py": "sha256:0f46cf254b1dbeb2dc9a65ffa7d52569e8a4a0d90fb0355e835019b798db450d",
     "packages/strategy-schema/python/quantlens_schema/control_plane_registrar_protocol_v1.py": "sha256:26d1480d4e527c1d11bcfedc557cb8776b338d0c11195c76c06ff57fede29f75",
     "packages/strategy-schema/python/quantlens_schema/final_holdout_access_protocol_v1.py": "sha256:0a5e7d971c3adb277fbe4e91e8be1a7d3e8fbbf466d74b80ec7a15fe7217b9ee",
